@@ -1,0 +1,10 @@
+{
+  "name": "aether-fanguard-bot",
+  "version": "1.0.0",
+  "description": "AETHER FANGUARD WhatsApp Bot",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {}
+}
